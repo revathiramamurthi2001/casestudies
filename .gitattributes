@@ -1,0 +1,10 @@
+# Ensure proper line endings for text files
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Treat PowerPoint presentations as binary files
+*.pptx binary
+*.ppt binary
+*.pdf binary

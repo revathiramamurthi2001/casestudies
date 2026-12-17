@@ -1,0 +1,18 @@
+# Speaker notes (kept local only)
+SPEAKER NOTES REGARDING CASE STUDIES/
+
+# Microsoft Office temporary lock files
+~$*.pptx
+~$*.ppt
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# Windows & macOS system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# OneDrive / editor artifacts
+*.bak
+.vscode/
