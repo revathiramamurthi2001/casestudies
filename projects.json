@@ -1,0 +1,54 @@
+[
+  {
+    "id": "natwest",
+    "category": "aml",
+    "badge": "AML & Regulatory Compliance",
+    "title": "NatWest AML/KYC Case Study",
+    "tags": [
+      "KYC / AML",
+      "Risk Identification",
+      "Transaction Monitoring"
+    ],
+    "points": [
+      "Analyzed AML/KYC compliance failures.",
+      "Identified risks and monitoring gaps.",
+      "Recommended improved KYC and transaction monitoring."
+    ],
+    "file": "KYC/NatWest%20AML_KYC%20Lapse%20Case%20Study.pptx"
+  },
+  {
+    "id": "reliance",
+    "category": "corporate",
+    "badge": "Corporate Actions & Custody",
+    "title": "Reliance Bonus Issue Case Study",
+    "tags": [
+      "Bonus Issue",
+      "Entitlements",
+      "Corporate Action Controls"
+    ],
+    "points": [
+      "Studied bonus share processing and entitlements.",
+      "Analyzed shareholder and market impact.",
+      "Evaluated corporate action controls."
+    ],
+    "file": "Corporate%20Action/Bonus%20Issue%20-%20Reliance%20Industries%20Case%20Study.pptx"
+  },
+  {
+    "id": "wirecard",
+    "category": "recon",
+    "badge": "Account Reconciliation & Controls",
+    "title": "Wirecard Reconciliation Case Study",
+    "tags": [
+      "Cash Reconciliation",
+      "Financial Reporting",
+      "Internal Controls",
+      "Cash Verification"
+    ],
+    "points": [
+      "Analyzed cash reconciliation failures.",
+      "Identified gaps in financial reporting and internal controls.",
+      "Highlighted the importance of cash verification."
+    ],
+    "file": "Reconciliation/Wirecard%20Fraud%20Case%20Study.pptx"
+  }
+]

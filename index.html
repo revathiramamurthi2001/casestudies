@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revathi Ramamurthi | Investment Banking Operations Portfolio</title>
+  <meta name="description" content="Portfolio of Revathi Ramamurthi — Investment Banking Operations Professional (CIBOP™) specializing in Middle Office, Securities Operations, Reconciliations, Corporate Actions, and KYC/AML Compliance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #080d1b;
+      --bg-elevated: #0d1529;
+      --panel: #111d32;
+      --txt: #f4f7ff;
+      --muted: #aebbd0;
+      --subtle: #7c8da8;
+      --cyan: #50e3d0;
+      --blue: #638cff;
+      --violet: #7c6bff;
+      --ink-dark: #07101d;
+      --line: rgba(255, 255, 255, 0.11);
+      --line-hover: rgba(80, 227, 208, 0.36);
+      --card-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.064), rgba(255, 255, 255, 0.016));
+      --card-shadow: 0 18px 45px rgba(0, 0, 0, 0.28);
+      --radius-lg: 19px;
+      --radius-md: 12px;
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      margin: 0;
+      font-family: "DM Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--txt);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 82% 6%, rgba(38, 61, 118, 0.38), transparent 36%),
+        radial-gradient(circle at 6% 48%, rgba(20, 100, 90, 0.18), transparent 34%),
+        radial-gradient(circle at 88% 78%, rgba(99, 140, 255, 0.14), transparent 32%);
+      background-attachment: fixed;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .wordmark { font-family: "Manrope", "Inter", -apple-system, BlinkMacSystemFont, sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: 72px;
+      background: rgba(8, 13, 27, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .wordmark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.22rem;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--txt);
+      white-space: nowrap;
+    }
+
+    .wordmark-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 12px rgba(80, 227, 208, 0.8);
+      margin-left: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.65rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.2s ease;
+      position: relative;
+      padding: 0.25rem 0;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--cyan); }
+
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--cyan), var(--blue));
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--txt);
+      cursor: pointer;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .menu-toggle:hover { border-color: var(--line-hover); color: var(--cyan); }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--cyan);
+      margin-bottom: 0.85rem;
+    }
+
+    .section-head { margin-bottom: 2.5rem; }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--txt);
+    }
+
+    .section-sub { margin: 0.85rem 0 0; max-width: 64ch; font-size: 0.98rem; color: var(--muted); }
+    section { padding: 5.25rem 0; position: relative; }
+
+    .hero { padding: 5.5rem 0 4.5rem; overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.9fr; gap: 3.25rem; align-items: center; }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.38rem 0.95rem;
+      border-radius: 999px;
+      background: rgba(80, 227, 208, 0.09);
+      border: 1px solid rgba(80, 227, 208, 0.26);
+      color: var(--cyan);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 1.35rem;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    .hero h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2.5rem, 5.4vw, 4.4rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+      color: var(--txt);
+    }
+
+    .hero-gradient-text {
+      background: linear-gradient(110deg, var(--cyan) 0%, var(--blue) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-role { margin: 0 0 1.25rem; font-size: 1.15rem; font-weight: 600; color: #d6e2f5; }
+    .hero-bio { margin: 0 0 2.1rem; font-size: 1rem; color: var(--muted); max-width: 58ch; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.85rem; align-items: center; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 13px 21px;
+      border-radius: var(--radius-md);
+      font-size: 0.92rem;
+      font-weight: 700;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--txt);
+      cursor: pointer;
+      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .btn:hover { transform: translateY(-4px); border-color: var(--line-hover); background: rgba(255, 255, 255, 0.07); }
+
+    .btn-primary {
+      background: linear-gradient(110deg, var(--cyan), var(--blue));
+      color: var(--ink-dark);
+      border: none;
+      box-shadow: 0 10px 30px rgba(80, 227, 208, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(110deg, #63ecda, #779bff);
+      box-shadow: 0 16px 36px rgba(80, 227, 208, 0.32);
+    }
+
+    .hero-visual { position: relative; display: flex; align-items: center; justify-content: center; }
+
+    .glow-orb {
+      position: absolute;
+      width: 370px;
+      height: 370px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(80, 227, 208, 0.26), rgba(99, 140, 255, 0.2) 55%, transparent 72%);
+      filter: blur(8px);
+      pointer-events: none;
+      animation: floatGlow 6s ease-in-out infinite;
+    }
+
+    @keyframes floatGlow {
+      0%, 100% { transform: translateY(0) scale(1); opacity: 0.9; }
+      50% { transform: translateY(-14px) scale(1.06); opacity: 1; }
+    }
+
+    .snapshot-card {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      background: linear-gradient(155deg, rgba(17, 29, 50, 0.86), rgba(11, 18, 35, 0.9));
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+    }
+
+    .snap-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.35rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .snap-brand { display: flex; align-items: center; gap: 0.8rem; }
+
+    .monogram {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(80, 227, 208, 0.18), rgba(99, 140, 255, 0.22));
+      border: 1px solid rgba(80, 227, 208, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Manrope", sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--cyan);
+      letter-spacing: 0.04em;
+    }
+
+    .snap-title { font-size: 0.95rem; font-weight: 700; color: var(--txt); margin: 0; }
+    .snap-sub { font-size: 0.78rem; color: var(--muted); margin: 0.1rem 0 0; }
+
+    .snap-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--cyan);
+      padding: 0.26rem 0.62rem;
+      border-radius: 999px;
+      background: rgba(80, 227, 208, 0.1);
+      border: 1px solid rgba(80, 227, 208, 0.25);
+    }
+
+    .metric-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.65rem; margin-bottom: 1.25rem; }
+
+    .metric-box {
+      padding: 0.75rem 0.65rem;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid var(--line);
+      text-align: center;
+    }
+
+    .metric-num { display: block; font-family: "Manrope", sans-serif; font-size: 1.25rem; font-weight: 800; color: var(--txt); line-height: 1.2; }
+    .metric-lbl { display: block; font-size: 0.7rem; color: var(--muted); margin-top: 0.18rem; }
+
+    .snap-list { list-style: none; margin: 0; padding: 0; }
+
+    .snap-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+      padding: 0.62rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.85rem;
+    }
+
+    .snap-list li:last-child { border-bottom: none; padding-bottom: 0; }
+
+    .snap-key { color: var(--subtle); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; flex-shrink: 0; }
+    .snap-val { color: var(--txt); font-weight: 600; text-align: right; }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 1.65rem;
+      box-shadow: var(--card-shadow);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover { transform: translateY(-5px); border-color: var(--line-hover); box-shadow: 0 24px 55px rgba(0, 0, 0, 0.36); }
+
+    .focus-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.15rem; }
+
+    .icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(80, 227, 208, 0.1);
+      border: 1px solid rgba(80, 227, 208, 0.22);
+      color: var(--cyan);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.1rem;
+    }
+
+    .focus-card h3 { margin: 0 0 0.5rem; font-size: 1.04rem; font-weight: 700; color: var(--txt); line-height: 1.3; }
+    .focus-card p { margin: 0; font-size: 0.89rem; color: var(--muted); line-height: 1.58; }
+
+    .timeline { position: relative; padding-left: 2rem; }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--cyan), rgba(99, 140, 255, 0.3), transparent);
+    }
+
+    .timeline-item { position: relative; margin-bottom: 1.35rem; }
+    .timeline-item:last-child { margin-bottom: 0; }
+
+    .timeline-dot {
+      position: absolute;
+      left: -2rem;
+      top: 1.65rem;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 2.5px solid var(--cyan);
+      box-shadow: 0 0 14px rgba(80, 227, 208, 0.75);
+    }
+
+    .exp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.15rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .date-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.28rem 0.78rem;
+      border-radius: 999px;
+      background: rgba(80, 227, 208, 0.11);
+      border: 1px solid rgba(80, 227, 208, 0.26);
+      color: var(--cyan);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .exp-role { margin: 0.45rem 0 0.2rem; font-size: 1.32rem; font-weight: 700; color: var(--txt); }
+    .exp-company { margin: 0; font-size: 0.96rem; color: #d6e2f5; font-weight: 600; }
+    .exp-domain { margin: 0.2rem 0 0; font-size: 0.86rem; color: var(--subtle); }
+    .exp-loc { font-size: 0.84rem; color: var(--muted); font-weight: 500; }
+
+    .bullet-list { margin: 0; padding: 0; list-style: none; }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 1.25rem;
+      margin-bottom: 0.62rem;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .bullet-list li:last-child { margin-bottom: 0; }
+
+    .bullet-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62rem;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--cyan);
+      opacity: 0.85;
+    }
+
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.75rem; }
+
+    .filter-btn {
+      padding: 0.48rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover { border-color: var(--line-hover); color: var(--txt); }
+
+    .filter-btn.active {
+      background: linear-gradient(110deg, var(--cyan), var(--blue));
+      border-color: transparent;
+      color: var(--ink-dark);
+      font-weight: 700;
+    }
+
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; }
+    .project-card { display: flex; flex-direction: column; }
+    .project-card.hidden { display: none; }
+
+    .project-tag {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 0.26rem 0.72rem;
+      border-radius: 999px;
+      background: rgba(99, 140, 255, 0.13);
+      border: 1px solid rgba(99, 140, 255, 0.28);
+      color: #9bb7ff;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.9rem;
+    }
+
+    .project-card h3 { margin: 0 0 0.85rem; font-size: 1.15rem; line-height: 1.35; color: var(--txt); }
+    .project-card .bullet-list { margin-bottom: 1.25rem; flex: 1; }
+    .project-card .bullet-list li { font-size: 0.89rem; margin-bottom: 0.5rem; }
+
+    .project-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--line);
+      margin-top: auto;
+    }
+
+    .text-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: none;
+      border: none;
+      padding: 0;
+      color: var(--cyan);
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .text-action:hover { opacity: 0.85; transform: translateX(3px); }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem; align-items: start; }
+
+    .col-heading {
+      margin: 0 0 1.25rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .cred-card-title { margin: 0.45rem 0 0.25rem; font-size: 1.04rem; font-weight: 700; color: var(--txt); line-height: 1.35; }
+    .cred-card-sub { margin: 0; font-size: 0.88rem; color: var(--muted); }
+    .cred-card-loc { margin: 0.35rem 0 0; font-size: 0.8rem; color: var(--subtle); font-weight: 500; }
+
+    .cert-stack { display: grid; gap: 1rem; }
+    .cert-card { padding: 1.25rem 1.4rem; }
+
+    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+
+    .skill-card h3 {
+      margin: 0 0 1.1rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--txt);
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .skill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 10px rgba(80, 227, 208, 0.65);
+    }
+
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 0.52rem; }
+
+    .chip {
+      display: inline-block;
+      padding: 0.38rem 0.78rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--line);
+      color: #d2def2;
+      font-size: 0.82rem;
+      font-weight: 500;
+      transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+    }
+
+    .chip:hover { border-color: rgba(80, 227, 208, 0.42); color: var(--cyan); background: rgba(80, 227, 208, 0.08); }
+
+    .contact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.15rem; }
+
+    .contact-card { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.35rem 1.5rem; }
+    .contact-left { display: flex; align-items: center; gap: 1rem; min-width: 0; }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(80, 227, 208, 0.1);
+      border: 1px solid rgba(80, 227, 208, 0.22);
+      color: var(--cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .ct-label { display: block; font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cyan); margin-bottom: 0.15rem; }
+    .ct-value { display: block; font-size: 0.94rem; font-weight: 600; color: var(--txt); word-break: break-word; }
+
+    .copy-btn {
+      padding: 0.42rem 0.75rem;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+
+    .copy-btn:hover { border-color: var(--line-hover); color: var(--cyan); }
+
+    footer { border-top: 1px solid var(--line); padding: 1.85rem 0; color: var(--subtle); font-size: 0.85rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(4, 8, 18, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      width: 100%;
+      max-width: 620px;
+      background: #0f192e;
+      border: 1px solid rgba(80, 227, 208, 0.28);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+      position: relative;
+      max-height: 88vh;
+      overflow-y: auto;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.25rem;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .modal-close:hover { border-color: var(--line-hover); color: var(--txt); }
+    .modal-box h3 { margin: 0.5rem 2.2rem 1rem 0; font-size: 1.35rem; line-height: 1.3; color: var(--txt); }
+    .modal-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
+
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 300;
+      padding: 0.75rem 1.15rem;
+      border-radius: 12px;
+      background: #122038;
+      border: 1px solid rgba(80, 227, 208, 0.45);
+      color: var(--txt);
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.show { opacity: 1; transform: none; }
+
+    @media (max-width: 980px) {
+      .hero-grid, .two-col { grid-template-columns: 1fr; }
+      .focus-grid { grid-template-columns: repeat(2, 1fr); }
+      .skills-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 760px) {
+      section { padding: 3.75rem 0; }
+      .hero { padding: 3.5rem 0 3rem; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.95rem;
+        padding: 1.25rem 1.5rem 1.5rem;
+        background: rgba(8, 13, 27, 0.97);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-links.open { display: flex; }
+      .focus-grid, .contact-grid { grid-template-columns: 1fr; }
+      .glow-orb { width: 260px; height: 260px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .glow-orb, .status-dot { animation: none; }
+      .card, .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="wordmark" aria-label="Revathi Ramamurthi Home">
+        REVATHI.R<span class="wordmark-dot" aria-hidden="true"></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#focus">Focus</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Case Studies</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="reveal show">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Middle Office &amp; Securities Operations Roles
+          </div>
+          <h1>Hello, I'm <span class="hero-gradient-text">Revathi Ramamurthi.</span></h1>
+          <p class="hero-role">Investment Banking Operations Professional (CIBOP&trade;)</p>
+          <p class="hero-bio">
+            Finance professional with 2 years of experience in Accounts Receivable operations and
+            CIBOP&trade; certification in Investment Banking Operations. Trained in the end-to-end
+            Trade Life Cycle, Clearing &amp; Settlement, Reconciliations, KYC/AML Compliance, and
+            Capital Markets &mdash; bringing proven strength in high-volume transaction processing,
+            client servicing, and stakeholder management to Middle Office and Securities Operations teams.
+          </p>
+          <div class="btn-row">
+            <a href="#projects" class="btn btn-primary">
+              Explore Case Studies
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/revathi-ramamurthi-2a0004453" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn Profile</a>
+            <a href="https://github.com/revathiramamurthi2001" target="_blank" rel="noopener noreferrer" class="btn">GitHub Profile</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal show">
+          <div class="glow-orb" aria-hidden="true"></div>
+          <aside class="snapshot-card" aria-label="Executive Profile Snapshot">
+            <div class="snap-header">
+              <div class="snap-brand">
+                <div class="monogram">RR</div>
+                <div>
+                  <p class="snap-title">Profile Snapshot</p>
+                  <p class="snap-sub">Bengaluru, Karnataka</p>
+                </div>
+              </div>
+              <span class="snap-badge">CIBOP&trade;</span>
+            </div>
+
+            <div class="metric-strip">
+              <div class="metric-box">
+                <span class="metric-num">2 Yrs</span>
+                <span class="metric-lbl">AR &amp; RCM Ops</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num" id="caseStudyCount">3</span>
+                <span class="metric-lbl">Case Studies</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">M.Com</span>
+                <span class="metric-lbl">Univ. of Madras</span>
+              </div>
+            </div>
+
+            <ul class="snap-list">
+              <li>
+                <span class="snap-key">Credential</span>
+                <span class="snap-val">CIBOP&trade; &mdash; Imarticus Learning</span>
+              </li>
+              <li>
+                <span class="snap-key">Markets Cert</span>
+                <span class="snap-val">NCFM &mdash; Capital Markets (NSE)</span>
+              </li>
+              <li>
+                <span class="snap-key">Core Tools</span>
+                <span class="snap-val">MS Excel &middot; MS Office Suite</span>
+              </li>
+              <li>
+                <span class="snap-key">Target Desk</span>
+                <span class="snap-val">Middle &amp; Back Office Ops</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="focus">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Core Capabilities</div>
+          <h2>Operational Focus Areas.</h2>
+          <p class="section-sub">
+            Combining high-volume transaction reconciliation experience with applied training across
+            investment banking Middle Office and Back Office workflows.
+          </p>
+        </div>
+
+        <div class="focus-grid">
+          <article class="card focus-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3>Trade Life Cycle &amp; Settlement</h3>
+            <p>End-to-end trade flow understanding covering trade support, confirmation, clearing, and settlement controls.</p>
+          </article>
+
+          <article class="card focus-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 11l3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+            </div>
+            <h3>Account &amp; Cash Reconciliation</h3>
+            <p>Structured ledger checks, break identification, root-cause analysis, and exception escalation in MS Excel.</p>
+          </article>
+
+          <article class="card focus-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3>Corporate Actions &amp; Custody</h3>
+            <p>Mapping event lifecycles, entitlement verification, custody coordination, and adjusted position controls.</p>
+          </article>
+
+          <article class="card focus-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>KYC/AML &amp; Compliance</h3>
+            <p>Customer due diligence, enhanced due diligence (EDD), transaction monitoring, and risk escalation checkpoints.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Career History</div>
+          <h2>Work Experience.</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="card">
+              <div class="exp-top">
+                <div>
+                  <span class="date-pill">2023 &mdash; 2025</span>
+                  <h3 class="exp-role">AR Process Associate</h3>
+                  <p class="exp-company">Prochant India Pvt. Ltd.</p>
+                  <p class="exp-domain">Revenue Cycle Management &amp; Accounts Receivable Operations</p>
+                </div>
+                <span class="exp-loc">Chennai, India</span>
+              </div>
+
+              <ul class="bullet-list">
+                <li>Managed end-to-end Accounts Receivable and Revenue Cycle operations across Commercial and Federal Insurance portfolios, maintaining timely claims follow-up and steady reimbursement recovery.</li>
+                <li>Partnered with U.S. insurance payers to resolve claim denials and payment discrepancies, preventing revenue leakage and reducing aging balances.</li>
+                <li>Executed detailed account reconciliations and AR aging analysis in Excel to identify unmatched balances and recover unpaid claims.</li>
+                <li>Investigated billing variances through root-cause analysis to eliminate recurring errors and improve overall claim processing accuracy.</li>
+                <li>Collaborated with internal operations teams and external stakeholders to resolve escalated exceptions in line with strict SLAs and audit quality standards.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Applied Analysis</div>
+          <h2>Case Studies.</h2>
+          <p class="section-sub">
+            Filter by operational domain to inspect financial control and compliance case studies &mdash; dynamically synced from <code>projects.json</code> in this repository.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter case studies by domain">
+          <button class="filter-btn active" type="button" data-filter="all">All (3)</button>
+          <button class="filter-btn" type="button" data-filter="aml">AML &amp; Compliance</button>
+          <button class="filter-btn" type="button" data-filter="corporate">Corporate Actions</button>
+          <button class="filter-btn" type="button" data-filter="recon">Reconciliation &amp; Controls</button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="card project-card reveal" data-category="aml">
+            <span class="project-tag">AML &amp; Regulatory Compliance</span>
+            <h3>NatWest AML/KYC Case Study</h3>
+            <ul class="bullet-list">
+              <li>Analyzed AML/KYC compliance failures.</li>
+              <li>Identified risks and monitoring gaps.</li>
+              <li>Recommended improved KYC and transaction monitoring.</li>
+            </ul>
+            <div class="project-footer">
+              <button type="button" class="text-action" data-case="natwest">Inspect Case Brief &rarr;</button>
+              <a class="text-action" href="KYC/NatWest%20AML_KYC%20Lapse%20Case%20Study.pptx" download>Download Deck &#8595;</a>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="corporate">
+            <span class="project-tag">Corporate Actions &amp; Custody</span>
+            <h3>Reliance Bonus Issue Case Study</h3>
+            <ul class="bullet-list">
+              <li>Studied bonus share processing and entitlements.</li>
+              <li>Analyzed shareholder and market impact.</li>
+              <li>Evaluated corporate action controls.</li>
+            </ul>
+            <div class="project-footer">
+              <button type="button" class="text-action" data-case="reliance">Inspect Case Brief &rarr;</button>
+              <a class="text-action" href="Corporate%20Action/Bonus%20Issue%20-%20Reliance%20Industries%20Case%20Study.pptx" download>Download Deck &#8595;</a>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="recon">
+            <span class="project-tag">Account Reconciliation &amp; Controls</span>
+            <h3>Wirecard Reconciliation Case Study</h3>
+            <ul class="bullet-list">
+              <li>Analyzed cash reconciliation failures.</li>
+              <li>Identified gaps in financial reporting and internal controls.</li>
+              <li>Highlighted the importance of cash verification.</li>
+            </ul>
+            <div class="project-footer">
+              <button type="button" class="text-action" data-case="wirecard">Inspect Case Brief &rarr;</button>
+              <a class="text-action" href="Reconciliation/Wirecard%20Fraud%20Case%20Study.pptx" download>Download Deck &#8595;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Academic &amp; Professional Development</div>
+          <h2>Education &amp; Certifications.</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="reveal">
+            <h3 class="col-heading">Academic Background</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="card">
+                  <h4 class="cred-card-title" style="margin-top: 0;">Certified Investment Banking Operations Professional (CIBOP&trade;)</h4>
+                  <p class="cred-card-sub">Imarticus Learning</p>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="card">
+                  <span class="date-pill">2021 &mdash; 2023</span>
+                  <h4 class="cred-card-title">Master of Commerce (M.Com)</h4>
+                  <p class="cred-card-sub">SDNB Vaishnav College (Autonomous) &mdash; Affiliated with University of Madras</p>
+                  <p class="cred-card-loc">Chennai, India</p>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="card">
+                  <span class="date-pill">2018 &mdash; 2021</span>
+                  <h4 class="cred-card-title">Bachelor of Commerce (B.Com)</h4>
+                  <p class="cred-card-sub">SDNB Vaishnav College (Autonomous) &mdash; Affiliated with University of Madras</p>
+                  <p class="cred-card-loc">Chennai, India</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="col-heading">Certifications</h3>
+            <div class="cert-stack">
+              <article class="card cert-card">
+                <h4 class="cred-card-title" style="margin-top: 0;">NSE Certification in Financial Markets (NCFM) &ndash; Fundamentals of Capital Markets</h4>
+                <p class="cred-card-sub">National Stock Exchange of India</p>
+              </article>
+
+              <article class="card cert-card">
+                <h4 class="cred-card-title" style="margin-top: 0;">Professional Email Writing &amp; Complete Communication Skills Masterclass</h4>
+                <p class="cred-card-sub">Udemy</p>
+              </article>
+
+              <article class="card cert-card">
+                <h4 class="cred-card-title" style="margin-top: 0;">Diploma in Computer Applications (DCA)</h4>
+                <p class="cred-card-sub">Foundational computing &amp; office productivity</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Competency Matrix</div>
+          <h2>Skills.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <h3><span class="skill-dot" aria-hidden="true"></span>Core Finance Skills</h3>
+            <div class="chip-wrap">
+              <span class="chip">Capital Markets</span>
+              <span class="chip">Trade Life Cycle</span>
+              <span class="chip">Clearing &amp; Settlement</span>
+              <span class="chip">Reconciliations</span>
+              <span class="chip">Derivatives &amp; OTC Products</span>
+              <span class="chip">KYC/AML Compliance</span>
+              <span class="chip">Risk &amp; Regulatory Compliance</span>
+              <span class="chip">Revenue Cycle Management (RCM)</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><span class="skill-dot" aria-hidden="true"></span>Technical Expertise</h3>
+            <div class="chip-wrap">
+              <span class="chip">MS Excel</span>
+              <span class="chip">MS Office Suite</span>
+              <span class="chip">Account Reconciliation</span>
+              <span class="chip">Transaction Processing</span>
+              <span class="chip">Data Analysis</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><span class="skill-dot" aria-hidden="true"></span>Professional Attributes</h3>
+            <div class="chip-wrap">
+              <span class="chip">Client Servicing</span>
+              <span class="chip">Stakeholder Management</span>
+              <span class="chip">Analytical Thinking</span>
+              <span class="chip">Attention to Detail</span>
+              <span class="chip">Problem Solving</span>
+              <span class="chip">Communication</span>
+              <span class="chip">Team Collaboration</span>
+              <span class="chip">Time Management</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Get In Touch</div>
+          <h2>Let's connect.</h2>
+          <p class="section-sub">
+            Reach out directly for Middle Office, Back Office, or Securities Operations opportunities in Bengaluru or across India.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-card reveal">
+            <a class="contact-left" href="mailto:revathiramamurthi2001@gmail.com">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <span>
+                <span class="ct-label">Email</span>
+                <span class="ct-value">revathiramamurthi2001@gmail.com</span>
+              </span>
+            </a>
+            <button type="button" class="copy-btn" data-copy="revathiramamurthi2001@gmail.com">Copy</button>
+          </div>
+
+          <div class="card contact-card reveal">
+            <div class="contact-left">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <span>
+                <span class="ct-label">Phone</span>
+                <span class="ct-value">+91 ##### ##682</span>
+              </span>
+            </div>
+            <a class="copy-btn" href="mailto:revathiramamurthi2001@gmail.com?subject=Contact%20Number%20Request">Request &#8599;</a>
+          </div>
+
+          <a class="card contact-card reveal" href="https://www.linkedin.com/in/revathi-ramamurthi-2a0004453" target="_blank" rel="noopener noreferrer">
+            <div class="contact-left">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </span>
+              <span>
+                <span class="ct-label">LinkedIn</span>
+                <span class="ct-value">revathi-ramamurthi-2a0004453</span>
+              </span>
+            </div>
+            <span class="copy-btn">Open &#8599;</span>
+          </a>
+
+          <a class="card contact-card reveal" href="https://github.com/revathiramamurthi2001" target="_blank" rel="noopener noreferrer">
+            <div class="contact-left">
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+              </span>
+              <span>
+                <span class="ct-label">GitHub</span>
+                <span class="ct-value">github.com/revathiramamurthi2001</span>
+              </span>
+            </div>
+            <span class="copy-btn">Open &#8599;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Revathi Ramamurthi &middot; Investment Banking Operations</span>
+      <span>Bengaluru, India</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close case study brief">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <span class="project-tag" id="modalBadge">Domain</span>
+      <h3 id="modalTitle">Case Study Title</h3>
+      <div class="modal-meta" id="modalTags"></div>
+      <ul class="bullet-list" id="modalPoints"></ul>
+      <div id="modalCtaWrap" style="margin-top: 1.5rem; display: none;">
+        <a href="#" download class="btn btn-primary">Download Presentation (.pptx) &#8595;</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard</div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById("menuToggle");
+      var navLinks = document.getElementById("navLinks");
+      if (toggle && navLinks) {
+        toggle.addEventListener("click", function () {
+          var isOpen = navLinks.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", String(isOpen));
+        });
+        navLinks.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            navLinks.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      var sections = document.querySelectorAll("main section[id]");
+      var navAnchors = document.querySelectorAll(".nav-links a");
+      function updateActiveNav() {
+        var scrollPos = window.scrollY + 130;
+        sections.forEach(function (sec) {
+          var top = sec.offsetTop;
+          var height = sec.offsetHeight;
+          var id = sec.getAttribute("id");
+          if (scrollPos >= top && scrollPos < top + height) {
+            navAnchors.forEach(function (a) {
+              a.classList.toggle("active", a.getAttribute("href") === "#" + id);
+            });
+          }
+        });
+      }
+      window.addEventListener("scroll", updateActiveNav, { passive: true });
+      updateActiveNav();
+
+      var revealEls = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach(function (el) { observer.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add("show"); });
+      }
+
+      var filterButtons = document.querySelectorAll(".filter-btn");
+      var projectCards = document.querySelectorAll(".project-card");
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var target = btn.getAttribute("data-filter");
+          filterButtons.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          projectCards.forEach(function (card) {
+            var cats = (card.getAttribute("data-category") || "").split(/\s+/);
+            var match = target === "all" || cats.indexOf(target) !== -1;
+            card.classList.toggle("hidden", !match);
+          });
+        });
+      });
+
+      var caseData = {
+        natwest: {
+          badge: "AML & Regulatory Compliance",
+          title: "NatWest AML/KYC Case Study",
+          tags: ["KYC / AML", "Risk Identification", "Transaction Monitoring"],
+          points: [
+            "Analyzed AML/KYC compliance failures.",
+            "Identified risks and monitoring gaps.",
+            "Recommended improved KYC and transaction monitoring."
+          ],
+          file: "KYC/NatWest%20AML_KYC%20Lapse%20Case%20Study.pptx"
+        },
+        reliance: {
+          badge: "Corporate Actions & Custody",
+          title: "Reliance Bonus Issue Case Study",
+          tags: ["Bonus Issue", "Entitlements", "Corporate Action Controls"],
+          points: [
+            "Studied bonus share processing and entitlements.",
+            "Analyzed shareholder and market impact.",
+            "Evaluated corporate action controls."
+          ],
+          file: "Corporate%20Action/Bonus%20Issue%20-%20Reliance%20Industries%20Case%20Study.pptx"
+        },
+        wirecard: {
+          badge: "Account Reconciliation & Controls",
+          title: "Wirecard Reconciliation Case Study",
+          tags: ["Cash Reconciliation", "Financial Reporting", "Internal Controls", "Cash Verification"],
+          points: [
+            "Analyzed cash reconciliation failures.",
+            "Identified gaps in financial reporting and internal controls.",
+            "Highlighted the importance of cash verification."
+          ],
+          file: "Reconciliation/Wirecard%20Fraud%20Case%20Study.pptx"
+        }
+      };
+
+      var modal = document.getElementById("caseModal");
+      var modalClose = document.getElementById("modalClose");
+      var modalBadge = document.getElementById("modalBadge");
+      var modalTitle = document.getElementById("modalTitle");
+      var modalTags = document.getElementById("modalTags");
+      var modalPoints = document.getElementById("modalPoints");
+      var modalCtaWrap = document.getElementById("modalCtaWrap");
+      var modalCtaLink = modalCtaWrap ? modalCtaWrap.querySelector("a") : null;
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function openModal(key) {
+        var item = caseData[key];
+        if (!item || !modal) return;
+        modalBadge.textContent = item.badge;
+        modalTitle.textContent = item.title;
+        modalTags.innerHTML = (item.tags || []).map(function (t) {
+          return '<span class="chip">' + escapeHtml(t) + "</span>";
+        }).join("");
+        modalPoints.innerHTML = (item.points || []).map(function (p) {
+          return "<li>" + escapeHtml(p) + "</li>";
+        }).join("");
+        if (modalCtaWrap && modalCtaLink) {
+          var targetHref = item.file || item.repoUrl || "";
+          if (targetHref) {
+            modalCtaLink.setAttribute("href", targetHref);
+            modalCtaWrap.style.display = "block";
+          } else {
+            modalCtaWrap.style.display = "none";
+          }
+        }
+        modal.classList.add("open");
+      }
+
+      function closeModal() {
+        if (modal) modal.classList.remove("open");
+      }
+
+      var projectGrid = document.getElementById("projectGrid");
+      if (projectGrid) {
+        projectGrid.addEventListener("click", function (e) {
+          var btn = e.target.closest("[data-case]");
+          if (btn) openModal(btn.getAttribute("data-case"));
+        });
+      }
+
+      if (modalClose) modalClose.addEventListener("click", closeModal);
+      if (modal) {
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") closeModal();
+      });
+
+      function renderDynamicProjects(items) {
+        if (!Array.isArray(items) || !items.length || !projectGrid) return;
+        projectGrid.innerHTML = "";
+        items.forEach(function (item, idx) {
+          var id = item.id || ("project_" + idx);
+          caseData[id] = item;
+          var href = item.file || item.repoUrl || "";
+          var card = document.createElement("article");
+          card.className = "card project-card reveal show";
+          card.setAttribute("data-category", item.category || "all");
+          card.innerHTML =
+            '<span class="project-tag">' + escapeHtml(item.badge || "Case Study") + "</span>" +
+            "<h3>" + escapeHtml(item.title || "") + "</h3>" +
+            '<ul class="bullet-list">' + (item.points || []).map(function (p) {
+              return "<li>" + escapeHtml(p) + "</li>";
+            }).join("") + "</ul>" +
+            '<div class="project-footer">' +
+              '<button type="button" class="text-action" data-case="' + escapeHtml(id) + '">Inspect Case Brief &rarr;</button>' +
+              (href ? '<a class="text-action" href="' + escapeHtml(href) + '" download>Download Deck &#8595;</a>' : "") +
+            "</div>";
+          projectGrid.appendChild(card);
+        });
+        projectCards = document.querySelectorAll(".project-card");
+        var allBtn = document.querySelector('.filter-btn[data-filter="all"]');
+        if (allBtn) allBtn.textContent = "All (" + items.length + ")";
+        var countEl = document.getElementById("caseStudyCount");
+        if (countEl) countEl.textContent = String(items.length);
+      }
+
+      /* Dynamically load ./projects.json whenever hosted on Netlify or GitHub Pages */
+      if (window.fetch && projectGrid) {
+        fetch("./projects.json", { cache: "no-store" })
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .then(function (items) {
+            if (Array.isArray(items) && items.length) renderDynamicProjects(items);
+          })
+          .catch(function () { /* Keep built-in fallback cards when opened locally */ });
+      }
+
+      var toast = document.getElementById("toast");
+      var toastTimer = null;
+
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("show");
+        }, 2200);
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast("Copied: " + text);
+          }).catch(function () {
+            fallbackCopy(text);
+          });
+        } else {
+          fallbackCopy(text);
+        }
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast("Copied: " + text);
+        } catch (err) {
+          showToast("Unable to copy automatically");
+        }
+        document.body.removeChild(ta);
+      }
+
+      document.querySelectorAll("[data-copy]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          copyText(btn.getAttribute("data-copy"));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
